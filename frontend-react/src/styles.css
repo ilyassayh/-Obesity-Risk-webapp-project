@@ -1,0 +1,82 @@
+:root{
+  --bg:#0b1220;
+  --card:#121a2b;
+  --muted:#9bb0d3;
+  --text:#e6eefc;
+  --accent:#6aa2ff;
+  --accent2:#22c55e;
+  --danger:#ef4444;
+  --warn:#f59e0b;
+  --border:#1e2a44;
+}
+
+*{ box-sizing: border-box; }
+html,body,#root{ height:100%; }
+body{
+  margin:0; font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+  background: radial-gradient(1200px 600px at 40% -10%, rgba(106,162,255,.15), transparent 60%),
+              radial-gradient(1200px 600px at 80% 120%, rgba(34,197,94,.12), transparent 60%),
+              var(--bg);
+  color: var(--text);
+}
+
+a{ color: var(--accent); text-decoration: none; }
+a:hover{ text-decoration: underline; }
+
+.container{ max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+.header{ position: sticky; top:0; backdrop-filter: blur(6px); background: linear-gradient(180deg, rgba(11,18,32,.9), rgba(11,18,32,.5)); border-bottom:1px solid var(--border); z-index:10; }
+.header-inner{ display:flex; align-items:center; justify-content:space-between; height:64px; }
+.brand{ font-weight:700; letter-spacing:.3px; }
+.nav{ display:flex; gap:14px; align-items:center; }
+.nav a{ color: var(--muted); }
+.nav a.active, .nav a:hover{ color: var(--text); }
+
+.main{ padding: 24px 0 40px; }
+.footer{ color: var(--muted); border-top:1px solid var(--border); padding: 24px 0; margin-top: 24px; }
+
+.card{
+  background: linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01));
+  border:1px solid var(--border);
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 12px 24px rgba(0,0,0,.2);
+  margin-bottom: 16px;
+}
+
+.h{ margin:.2rem 0 1rem; }
+.sub{ color: var(--muted); margin:.25rem 0 .75rem; }
+
+.row{ display:grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap:12px; }
+@media (max-width: 720px){ .row{ grid-template-columns: 1fr; } }
+
+label{ display:block; font-size:.9rem; color:var(--muted); margin-bottom:6px; }
+input, select, textarea{
+  width:100%; padding:10px 12px; border-radius:10px; border:1px solid var(--border);
+  background:#0f1729; color:var(--text);
+}
+input::placeholder{ color:#6e7ea3; }
+
+.btn{ background: var(--accent); color: #0b1220; border:none; padding:10px 16px; border-radius: 10px; cursor:pointer; font-weight:600; }
+.btn:hover{ filter: brightness(1.1); }
+.btn-ghost{ background: transparent; color: var(--text); border:1px solid var(--border); padding:9px 14px; border-radius:10px; cursor:pointer; }
+.btn-danger{ background: var(--danger); color:white; border:none; padding:10px 16px; border-radius:10px; cursor:pointer; }
+.badge{ display:inline-block; border:1px solid var(--border); padding:4px 8px; border-radius:999px; color:var(--text); background:#0f1729; }
+.kv{ display:grid; grid-template-columns: 160px 1fr; gap:8px; align-items:center; }
+
+.mono{ font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; font-size:.9rem; color:#c7d2fe; }
+
+/* Chart bars */
+.chart .bar{ display:flex; gap:10px; align-items:center; margin:6px 0; }
+.chart .bar .name{ width:230px; color:var(--muted); font-size:.95rem; }
+.chart .bar .w{ position:relative; flex:1; height:12px; border:1px solid var(--border); border-radius:999px; background: #0f1729; overflow:hidden; }
+.chart .bar .w span{ position:absolute; left:0; top:0; bottom:0; width:0; background: linear-gradient(90deg, var(--accent), #b3d0ff); transition: width .35s ease; }
+.chart .bar.top .w span{ background: linear-gradient(90deg, var(--accent2), #85f3b2); }
+.chart .bar .p{ width:70px; text-align:right; color:#dbe7ff; }
+
+/* Toast & Loading */
+.toast{ position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background:#0f1729; border:1px solid var(--border); padding:10px 14px; border-radius:10px; opacity:0; pointer-events:none; transition: opacity .2s ease; }
+.toast.show{ opacity:1; }
+.loading{ position:fixed; inset:0; display:flex; align-items:center; justify-content:center; background:rgba(11,18,32,.35); opacity:0; pointer-events:none; transition: opacity .2s ease; }
+.loading.show{ opacity:1; pointer-events:auto; }
+.spinner{ width:32px; height:32px; border-radius:50%; border:3px solid rgba(255,255,255,.18); border-top-color: var(--accent); animation: spin .75s linear infinite; }
+@keyframes spin{ to{ transform: rotate(360deg);} }

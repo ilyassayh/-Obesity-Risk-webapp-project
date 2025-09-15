@@ -1,0 +1,43 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: obesity_db
+    environment:
+      POSTGRES_USER: obesity
+      POSTGRES_PASSWORD: obesity
+      POSTGRES_DB: obesity
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U obesity -d obesity"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: project-web:latest
+    container_name: obesity_api
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg2://obesity:obesity@db:5432/obesity
+      JWT_SECRET: supersecret_change_me
+      JWT_ALGORITHM: HS256
+      CORS_ORIGINS: '["*"]'
+      APP_ENV: docker
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/healthz"]
+      interval: 10s
+      timeout: 3s
+      retries: 30
+
+volumes:
+  pgdata:
