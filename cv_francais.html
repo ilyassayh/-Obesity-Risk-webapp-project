@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ilyas Sayh - Data Scientist CV</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 210mm;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        
+        .header .title {
+            font-size: 1.3em;
+            margin-bottom: 20px;
+            opacity: 0.95;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            font-size: 0.9em;
+        }
+        
+        .contact-info div {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .section {
+            margin-bottom: 35px;
+        }
+        
+        .section-title {
+            color: #667eea;
+            font-size: 1.5em;
+            font-weight: 700;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .experience-item, .project-item, .education-item {
+            margin-bottom: 25px;
+            padding-left: 20px;
+            border-left: 3px solid #e0e0e0;
+        }
+        
+        .experience-item h3, .project-item h3, .education-item h3 {
+            color: #333;
+            font-size: 1.2em;
+            margin-bottom: 5px;
+        }
+        
+        .experience-item .meta, .project-item .meta, .education-item .meta {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 10px;
+            font-size: 0.95em;
+        }
+        
+        .experience-item ul, .project-item ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+        
+        .experience-item li, .project-item li {
+            margin-bottom: 8px;
+            color: #555;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .skill-category {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+        
+        .skill-category h4 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+        
+        .skill-category p {
+            color: #555;
+            font-size: 0.9em;
+            line-height: 1.8;
+        }
+        
+        .languages {
+            display: flex;
+            gap: 30px;
+            font-size: 1.1em;
+        }
+        
+        .languages span {
+            background: #667eea;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-weight: 500;
+        }
+        
+        a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+        
+        @media print {
+            body {
+                background: white;
+            }
+            .container {
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>ILYAS SAYH</h1>
+            <div class="title">Data Scientist</div>
+            <div class="contact-info">
+                <div>📍 Casablanca, Maroc</div>
+                <div>📞 (+212) 06 16 29 43 08</div>
+                <div>✉️ ilyassayh222@gmail.com</div>
+                <div>🔗 <a href="https://github.com/ilyassayh" style="color: white;">github.com/ilyassayh</a></div>
+                <div>👤 22 ans</div>
+            </div>
+        </div>
+        
+        <div class="content">
+            <div class="section">
+                <h2 class="section-title">Expériences Professionnelles</h2>
+                
+                <div class="experience-item">
+                    <h3>Stagiaire Développeur Data/IA</h3>
+                    <div class="meta">Simplon Maghreb – Casablanca | Novembre 2025 – Aujourd'hui</div>
+                    <ul>
+                        <li>Participation à une formation intensive en Data Science et Intelligence Artificielle, alliant théorie et pratique</li>
+                        <li>Développement d'applications web IA avec FastAPI, intégration de modèles IA et gestion des bases de données (PostgreSQL, SQL)</li>
+                        <li>Compétences clés : POO, Docker, OpenCV, matplotlib, seaborn, Git/GitHub, CI/CD</li>
+                    </ul>
+                </div>
+                
+                <div class="experience-item">
+                    <h3>Stage PFE (Licence Professionnelle)</h3>
+                    <div class="meta">SygmaAI – Casablanca | Mars 2025 – Juin 2025</div>
+                    <ul>
+                        <li>Développement d'une application web intelligente « Car Repair Cost Estimator (Next-Gen) » permettant d'estimer les coûts de réparation automobile à partir d'images</li>
+                        <li>Développement du backend avec Flask (architecture modulaire en blueprints, API REST, gestion des utilisateurs et authentification)</li>
+                        <li>Conception et intégration d'un modèle de détection de dommages sur photos de véhicules (OpenCV, TensorFlow) pour estimer automatiquement les coûts de réparation</li>
+                        <li>Intégration du modèle IA dans une application web Flask/FastAPI avec PostgreSQL pour la gestion des données</li>
+                        <li>Lien GitHub : <a href="https://github.com/ilyassayh/Car-Repair-Cost-Estimator-web-applicationproject">Car Repair Cost Estimator</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2 class="section-title">Projets Académiques</h2>
+                
+                <div class="project-item">
+                    <h3>Spam Detector AI Project</h3>
+                    <div class="meta">Système de Classification d'E-mails par Machine Learning</div>
+                    <ul>
+                        <li>Développement d'un système intelligent de classification d'e-mails utilisant le Machine Learning pour distinguer les spams des messages légitimes</li>
+                        <li>Conception d'une interface web interactive avec Streamlit, permettant l'analyse en temps réel et la visualisation des résultats (word clouds, scores de confiance)</li>
+                        <li>Entraînement d'un modèle Linear SVC avec vectorisation TF-IDF sur un dataset de 31 716 e-mails (≈ 50 % spam / 50 % légitimes)</li>
+                        <li>Optimisation des hyperparamètres via RandomizedSearchCV, avec SVM comme meilleur modèle (Rappel : 68,75 %, F1-Score : 55,81 %)</li>
+                        <li>Atteinte d'une précision de 98,7 % sur les principales métriques (Accuracy, Precision, Recall, F1-Score)</li>
+                        <li><strong>Technologies :</strong> Python, scikit-learn, NLTK, TF-IDF, Pandas, NumPy, Plotly, Matplotlib, Seaborn, Streamlit</li>
+                        <li>Lien GitHub : <a href="https://github.com/ilyassayh/Spam-Detector-AI-Project">Spam Detector AI</a></li>
+                    </ul>
+                </div>
+                
+                <div class="project-item">
+                    <h3>Biblio-AI-Dev — Application de Bibliothèque Intelligente (FastAPI + Recommandation IA)</h3>
+                    <div class="meta">Gestion de Bibliothèque Full-Stack avec Recommandations IA</div>
+                    <ul>
+                        <li>Développement d'une application web complète de gestion de bibliothèque intégrant un système de recommandation IA basé sur la similarité de contenu (TF-IDF + cosine similarity)</li>
+                        <li>Conception du backend avec FastAPI, SQLAlchemy et PostgreSQL, incluant une architecture modulaire (routes, modèles, sécurité, sessions)</li>
+                        <li>Création d'un scraper Selenium pour extraire automatiquement des livres depuis books.toscrape.com et générer les artefacts d'entraînement du moteur de recommandation</li>
+                        <li>Intégration d'une interface web dynamique avec Jinja2, gestion des utilisateurs (inscription, login, rôle admin), et génération automatique de suggestions à partir d'une description libre</li>
+                        <li>Implémentation de fonctionnalités avancées : tableau de bord, statistiques, réservations, authentification sécurisée, et API publique pour les recommandations</li>
+                        <li><strong>Technologies :</strong> Python, FastAPI, SQLAlchemy, Jinja2, Selenium, scikit-learn, TF-IDF, Pandas, NLTK, Docker, PostgreSQL</li>
+                        <li>Lien GitHub : <a href="https://github.com/ilyassayh/library-intelligence-Project">Library Intelligence</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2 class="section-title">Formation</h2>
+                
+                <div class="education-item">
+                    <h3>Licence Professionnelle en Intelligence Artificielle et Business</h3>
+                    <div class="meta">2024 - 2025</div>
+                </div>
+                
+                <div class="education-item">
+                    <h3>Diplôme de Technicien Spécialisé en Développement Informatique</h3>
+                    <div class="meta">Institut Spécialisé de Technologie Appliquée (ISTA) | 2022 - 2024</div>
+                </div>
+                
+                <div class="education-item">
+                    <h3>Baccalauréat en Sciences Physiques</h3>
+                    <div class="meta">Tarik ibn Ziyad | 2021 - 2022</div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2 class="section-title">Connaissances et Compétences</h2>
+                
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h4>Science des Données</h4>
+                        <p>Machine Learning (Classification, Clustering, Régression), Deep Learning (TensorFlow, Keras, PyTorch), NLP (SpaCy, NLTK, LLMs)</p>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h4>Modèles IA</h4>
+                        <p>Frontier Models, Open-Source LLMs, Fine-tuning (QLoRA), RAG, Agentic Workflows</p>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h4>Développement IA</h4>
+                        <p>HuggingFace, LangChain, Gradio, Vector Databases, APIs IA</p>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h4>Préparation des Données</h4>
+                        <p>Python (Pandas, NumPy), Excel, ETL</p>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h4>Visualisation des Données</h4>
+                        <p>Power BI, Tableau, Excel, Seaborn, Matplotlib, Plotly</p>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h4>Interrogation des Données</h4>
+                        <p>SQL (MySQL, SQL Server, PostgreSQL)</p>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h4>Outils Cloud et DevOps</h4>
+                        <p>AWS, Git, GitHub, Docker, CI/CD</p>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h4>Programmation</h4>
+                        <p>Python, PHP, HTML/CSS, React.js</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2 class="section-title">Langues</h2>
+                <div class="languages">
+                    <span>Arabe</span>
+                    <span>Français</span>
+                    <span>Anglais</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
